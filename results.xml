@@ -1,0 +1,14 @@
+[
+    {
+        "port": 111,
+        "service": "Unknown",
+        "banner": "No banner",
+        "vulnerability": null
+    },
+    {
+        "port": 53,
+        "service": "DNS",
+        "banner": "No banner",
+        "vulnerability": null
+    }
+]
